@@ -1,0 +1,113 @@
+{
+  "antibiotic": {
+    "title": "NHÓM THUỐC KHÁNG SINH",
+    "description": "Danh sách các sản phẩm thuốc kháng sinh hiện có trong hệ thống.",
+    "products": [
+      {
+        "name": "Florfenicol",
+        "use": "Hỗ trợ điều trị các bệnh liên quan đến hô hấp và tiêu hoá trên vật nuôi.",
+        "target": "Gia cầm, heo",
+        "type": "Thuốc kháng sinh",
+        "status": "Còn hàng"
+      },
+      {
+        "name": "Doxycycline",
+        "use": "Hỗ trợ các bệnh liên quan đến hô hấp, CRD và viêm nhiễm.",
+        "target": "Gia cầm",
+        "type": "Thuốc kháng sinh",
+        "status": "Còn hàng"
+      },
+      {
+        "name": "Amoxicillin",
+        "use": "Hỗ trợ điều trị các bệnh do vi khuẩn nhạy cảm.",
+        "target": "Gia súc, gia cầm",
+        "type": "Thuốc kháng sinh",
+        "status": "Còn hàng"
+      }
+    ]
+  },
+
+  "vitamin": {
+    "title": "NHÓM VITAMIN - KHOÁNG",
+    "description": "Danh sách sản phẩm hỗ trợ tăng sức đề kháng, bổ sung vitamin và khoáng chất.",
+    "products": [
+      {
+        "name": "Vitamin D3",
+        "use": "Hỗ trợ hấp thu canxi, chắc xương và tăng sức đề kháng.",
+        "target": "Gia cầm, gia súc",
+        "type": "Vitamin - khoáng",
+        "status": "Còn hàng"
+      },
+      {
+        "name": "ADE B.Complex",
+        "use": "Bổ sung vitamin tổng hợp, hỗ trợ vật nuôi phục hồi sức khỏe.",
+        "target": "Gia cầm, heo, bò",
+        "type": "Vitamin tổng hợp",
+        "status": "Còn hàng"
+      },
+      {
+        "name": "Electrolyte C",
+        "use": "Bổ sung điện giải, hỗ trợ giảm stress khi thời tiết thay đổi.",
+        "target": "Gia cầm, gia súc",
+        "type": "Điện giải",
+        "status": "Còn hàng"
+      }
+    ]
+  },
+
+  "digestion": {
+    "title": "NHÓM MEN TIÊU HOÁ",
+    "description": "Danh sách sản phẩm hỗ trợ đường ruột, tiêu hoá và hấp thu thức ăn.",
+    "products": [
+      {
+        "name": "Men Tiêu Hoá",
+        "use": "Hỗ trợ tiêu hoá, cân bằng hệ vi sinh đường ruột.",
+        "target": "Gia cầm, heo",
+        "type": "Men vi sinh",
+        "status": "Còn hàng"
+      },
+      {
+        "name": "Probiotic Plus",
+        "use": "Tăng hấp thu thức ăn, hỗ trợ giảm rối loạn tiêu hoá.",
+        "target": "Gia cầm, heo, thủy sản",
+        "type": "Probiotic",
+        "status": "Còn hàng"
+      },
+      {
+        "name": "Enzyme Digest",
+        "use": "Hỗ trợ phân giải thức ăn, cải thiện hiệu quả sử dụng cám.",
+        "target": "Gia cầm, heo",
+        "type": "Enzyme tiêu hoá",
+        "status": "Còn hàng"
+      }
+    ]
+  },
+
+  "aquatic": {
+    "title": "NHÓM THUỶ SẢN",
+    "description": "Danh sách sản phẩm dành cho tôm cá và môi trường nước ao nuôi.",
+    "products": [
+      {
+        "name": "Water Clean",
+        "use": "Hỗ trợ xử lý môi trường nước ao nuôi.",
+        "target": "Tôm, cá",
+        "type": "Xử lý nước",
+        "status": "Còn hàng"
+      },
+      {
+        "name": "Mineral Aqua",
+        "use": "Bổ sung khoáng chất cho tôm cá.",
+        "target": "Tôm, cá",
+        "type": "Khoáng thủy sản",
+        "status": "Còn hàng"
+      },
+      {
+        "name": "Aqua Probiotic",
+        "use": "Hỗ trợ ổn định hệ vi sinh trong môi trường nước.",
+        "target": "Tôm, cá",
+        "type": "Vi sinh thủy sản",
+        "status": "Còn hàng"
+      }
+    ]
+  }
+}

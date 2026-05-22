@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập - AVM CARE</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background:
+                radial-gradient(circle at top left, #003366, transparent 35%),
+                radial-gradient(circle at bottom right, #4d3300, transparent 35%),
+                #050816;
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .box {
+            width: 90%;
+            max-width: 430px;
+            background: #0c1b2d;
+            padding: 40px;
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 0 30px rgba(0, 174, 255, 0.25);
+            border: 1px solid rgba(255, 215, 0, 0.25);
+        }
+
+        h1 {
+            color: #ffd700;
+            font-size: 34px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #ccc;
+            margin-bottom: 20px;
+        }
+
+        input {
+            width: 100%;
+            padding: 15px;
+            margin: 10px 0;
+            border: none;
+            border-radius: 30px;
+            outline: none;
+            font-size: 16px;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            margin-top: 15px;
+            border: none;
+            border-radius: 30px;
+            background: linear-gradient(45deg, #00aeff, #ffd700);
+            color: black;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            transform: translateY(-3px);
+        }
+
+        a {
+            color: #00aeff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        #message {
+            margin-top: 18px;
+            color: #ffd700;
+            font-weight: bold;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+        <h1>AVM CARE</h1>
+
+        <p>Đăng nhập tài khoản</p>
+
+        <input type="text" id="username" placeholder="Tên đăng nhập">
+
+        <input type="password" id="password" placeholder="Mật khẩu">
+
+        <button onclick="loginUser()">Đăng nhập</button>
+
+        <p style="margin-top: 20px;">
+            Chưa có tài khoản?
+            <a href="dangky.html">Đăng ký</a>
+        </p>
+
+        <div id="message"></div>
+    </div>
+
+    <script>
+        function loginUser() {
+    const username = document.getElementById("username").value.trim();
+    const password = document.getElementById("password").value.trim();
+    const message = document.getElementById("message");
+
+    if (username === "" || password === "") {
+        message.innerHTML = "Vui lòng nhập đầy đủ thông tin.";
+        return;
+    }
+
+    let users = JSON.parse(localStorage.getItem("users")) || [];
+
+    let foundUser = users.find(function(user) {
+        return user.username === username && user.password === password;
+    });
+
+    if (foundUser) {
+        localStorage.setItem("isLogin", "true");
+        localStorage.setItem("currentUser", foundUser.username);
+
+        message.innerHTML = "Đăng nhập thành công! Đang vào trang chính...";
+
+        setTimeout(function () {
+            window.location.href = "index.html";
+        }, 1200);
+    } else {
+        message.innerHTML = "Sai tên đăng nhập hoặc mật khẩu.";
+    }
+}
+    </script>
+
+</body>
+
+</html>
